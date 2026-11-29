@@ -9,7 +9,7 @@ require (
 	connectrpc.com/connect v1.21.1
 	connectrpc.com/grpchealth v1.5.0
 	github.com/Pallinder/go-randomdata v1.2.0
-	github.com/alicebob/miniredis/v2 v2.40.0
+	github.com/alicebob/miniredis/v2 v2.41.0
 	github.com/arangodb/go-driver v1.6.9
 	github.com/cskr/pubsub v1.0.2
 	github.com/evanphx/json-patch v5.9.11+incompatible
